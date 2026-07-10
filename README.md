@@ -7,7 +7,7 @@ This project demonstrates a complete data analytics workflow using Python, SQL, 
 
 The project uses a structured dataset containing business-related information for analysis. The data is cleaned and transformed to ensure accuracy before visualization and reporting.
 
-# Tools & Technologies
+## Tools & Technologies
 Python (Pandas, NumPy, Matplotlib, Seaborn)
 Jupyter Notebook
 SQL (PostgreSQL / MySQL / SQL Server)
@@ -16,39 +16,39 @@ Gamma AI (for presentation/app creation)
 Git & GitHub
 
 ## Project Workflow
-# 1. Data Loading
+1. Data Loading
 Import dataset into Python.
 Inspect data structure and data types.                                                                                        
-# 2. Exploratory Data Analysis (EDA)
+2. Exploratory Data Analysis (EDA)
 Analyze summary statistics.
 Identify trends and patterns.
 Visualize distributions and relationships.                                                                                     
-# 3. Data Cleaning
+3. Data Cleaning
 Handle missing values.
 Remove duplicates.
 Correct inconsistent data.
 Format columns appropriately.                                                                                                         
-# 4. SQL Analysis
+4. SQL Analysis
 Import cleaned data into the database.
 Execute SQL queries to:
 Filter records
 Aggregate data
 Perform joins
 Generate business insights                                                                                                     
-# 5. Power BI Dashboard
+5. Power BI Dashboard
 Create an interactive dashboard including:
 KPIs
 Charts and graphs
 Filters/Slicers
 Business insights                                                                                                              
-# 6. Report
+6. Report
 Prepare a concise report summarizing:
 Objectives
 Data preparation
 Key findings
 Dashboard insights
 Recommendations                                                                                                                
-# 7. AI App using Gamma
+7. AI App using Gamma
 Develop a presentation or application in Gamma to showcase:
 Project overview
 Visualizations
